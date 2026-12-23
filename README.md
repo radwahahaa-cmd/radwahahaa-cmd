@@ -1,10 +1,12 @@
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/260838279?v=4" alt="Blue Octopus avatar" width="148" />
+<img src="./assets/banner.png" width="1200" alt="Blue Octopus Reading Room — Radiologist, Researcher, Curious Mind" />
 
-# Blue Octopus Reading Room
+<br />
 
-**Radiologist · Researcher · Curious Mind**
+<img src="./assets/blue-octopus.webp" width="210" alt="Original hand-drawn blue octopus listening to headphones" />
+
+
 
 *Eight arms. Endless curiosity. One little reading room.*
 
@@ -24,7 +26,7 @@ I am interested in connecting radiology and artificial intelligence, making comp
 
 ### 🩻 Medicine & Imaging
 
-![#Radiologist](https://img.shields.io/badge/%23Radiologist-25364A?style=flat-square) ![#Radiology](https://img.shields.io/badge/%23Radiology-80B1E6?style=flat-square) ![#Neuroradiology](https://img.shields.io/badge/%23Neuroradiology-25364A?style=flat-square) ![#MSKImaging](https://img.shields.io/badge/%23MSKImaging-80B1E6?style=flat-square) ![#MedicalImaging](https://img.shields.io/badge/%23MedicalImaging-25364A?style=flat-square) ![#MRI](https://img.shields.io/badge/%23MRI-80B1E6?style=flat-square) ![#CT](https://img.shields.io/badge/%23CT-25364A?style=flat-square) ![#Ultrasound](https://img.shields.io/badge/%23Ultrasound-80B1E6?style=flat-square) ![#AcademicMedicine](https://img.shields.io/badge/%23AcademicMedicine-25364A?style=flat-square) ![#EvidenceBasedMedicine](https://img.shields.io/badge/%23EvidenceBasedMedicine-80B1E6?style=flat-square)
+![#Radiologist](https://img.shields.io/badge/%23Radiologist-25364A?style=flat-square) ![#Radiology](https://img.shields.io/badge/%23Radiology-80B1E6?style=flat-square) ![#Neuroradiology](https://img.shields.io/badge/%23Neuroradiology-25364A?style=flat-square) ![#MSK](https://img.shields.io/badge/%23MSK-25364A?style=flat-square) ![#MSKImaging](https://img.shields.io/badge/%23MSKImaging-80B1E6?style=flat-square) ![#MedicalImaging](https://img.shields.io/badge/%23MedicalImaging-25364A?style=flat-square) ![#MRI](https://img.shields.io/badge/%23MRI-80B1E6?style=flat-square) ![#CT](https://img.shields.io/badge/%23CT-25364A?style=flat-square) ![#Ultrasound](https://img.shields.io/badge/%23Ultrasound-80B1E6?style=flat-square) ![#AcademicMedicine](https://img.shields.io/badge/%23AcademicMedicine-25364A?style=flat-square) ![#EvidenceBasedMedicine](https://img.shields.io/badge/%23EvidenceBasedMedicine-80B1E6?style=flat-square)
 
 ### 🧠 Research & Technology
 
